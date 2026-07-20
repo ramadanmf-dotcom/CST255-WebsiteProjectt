@@ -1,0 +1,79 @@
+/* =========================================
+   Base Styles (Readability & Backgrounds)
+   ========================================= */
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background-color: #f4f1ec;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0 auto;
+    max-width: 900px;
+    padding: 20px;
+}
+
+/* =========================================
+   Navigation (Organization & Consistency)
+   ========================================= */
+nav {
+    background-color: #1f4e79;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #d8d8d8;
+}
+
+/* =========================================
+   Typography & Spacing 
+   ========================================= */
+h1, h2 {
+    color: #1f4e79;
+    margin-top: 30px;
+}
+
+h1 {
+    border-bottom: 2px solid #1f4e79;
+    padding-bottom: 10px;
+    font-size: 2.2rem;
+}
+
+p, ul, ol {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #d0d0d0;
+    margin: 30px 0;
+}
+
+/* =========================================
+   Media & Borders (Visual Separation)
+   ========================================= */
+img, iframe {
+    border: 3px solid #1f4e79;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    display: block;
+    max-width: 100%;
+    margin: 15px 0 30px 0;
+}
